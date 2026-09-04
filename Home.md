@@ -11,12 +11,12 @@
 | 分区 | 内容 | 入口 |
 |------|------|------|
 | 最高原则 | 项目宪法：技术栈、架构分层、硬性边界、SDD 双循环门禁 | [Constitutions](Constitutions) |
-| Harness 约束 | 安全 / 架构 / 资源 / 业务四类上下文约束 | [security](docs/harness/context-package/security) · [architecture](docs/harness/context-package/architecture) · [resource](docs/harness/context-package/resource) · [business](docs/harness/context-package/business) |
-| 工具模式 | AI Agent 可调用工具与权限层级 | [tool-schema](docs/harness/tool-schema/tool-schema) |
-| 评测集 | 约束验收场景（含计算口径断言） | [eval-set](docs/harness/eval-set/eval-set) |
-| 知识库 | ADR、前后端架构、设计系统、测试策略、代码规范、业务不变量 | [ADR 索引](docs/knowledge/arch/adr/README) · [后端架构](docs/knowledge/arch/backend/backend-architecture) · [前端架构](docs/knowledge/arch/frontend/frontend-architecture) · [设计系统](docs/knowledge/design-system/design-system) · [测试策略](docs/knowledge/quality/test-strategy) · [Java 规范](docs/knowledge/code-standard/java/standard) · [TS 规范](docs/knowledge/code-standard/typescript/standard) · [业务不变量](docs/knowledge/business-rule/invariants) |
-| 需求 | PRD 索引与口径裁决、MVP v1 | [PRD 索引](docs/prd/README) · [MVP v1](docs/prd/mvp/mvp-v1) |
-| 项目自述 | 项目介绍 / 技术栈说明 / 开发规范 | [项目介绍](doscFile/01-项目介绍) · [技术栈说明](doscFile/02-技术栈说明) · [开发规范](doscFile/03-开发规范) |
+| Harness 约束 | 安全 / 架构 / 资源 / 业务四类上下文约束 | [security](harness-security) · [architecture](harness-architecture) · [resource](harness-resource) · [business](harness-business) |
+| 工具模式 | AI Agent 可调用工具与权限层级 | [tool-schema](harness-tool-schema) |
+| 评测集 | 约束验收场景（含计算口径断言） | [eval-set](harness-eval-set) |
+| 知识库 | ADR、前后端架构、设计系统、测试策略、代码规范、业务不变量 | [ADR 索引](arch-adr) · [后端架构](arch-backend) · [前端架构](arch-frontend) · [设计系统](design-system) · [测试策略](test-strategy) · [Java 规范](code-standard-java) · [TS 规范](code-standard-typescript) · [业务不变量](business-invariants) |
+| 需求 | PRD 索引与口径裁决、MVP v1 | [PRD 索引](prd-index) · [MVP v1](prd-mvp-v1) |
+| 项目自述 | 项目介绍 / 技术栈说明 / 开发规范 | [项目介绍](01-项目介绍) · [技术栈说明](02-技术栈说明) · [开发规范](03-开发规范) |
 
 ## 开发流程（SDD 双循环）
 

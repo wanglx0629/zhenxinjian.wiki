@@ -28,4 +28,4 @@
 
 **负向 / 权衡**：单体扩展上限存在（用户量大后需拆分）；三端样板由脚手架锁定，深度定制需理解脚手架约定；UniApp 跨端 API 受小程序运行时限制（禁止直接 DOM 操作）。
 
-**后续约束**：依赖方向与禁止模式见 [architecture.md](../../../harness/context-package/architecture.md)。
+**后续约束**：依赖方向与禁止模式见 [architecture.md](harness-architecture)。

@@ -41,7 +41,7 @@
 3. `MRD-PRD/臻心减小程序V1.1高保真原型/`（16 页可交互原型，P01–P16 / F01–F27）
 4. `doscFile/`（项目介绍 / 技术栈说明 / 开发规范）
 
-> 任何需求变更须由 PM 更新 PRD 后同步至 [docs/prd/](./docs/prd/README.md)，代码实现以最新 PRD 与原型为准。
+> 任何需求变更须由 PM 更新 PRD 后同步至 [docs/prd/](prd-index)，代码实现以最新 PRD 与原型为准。
 
 ***
 
@@ -98,7 +98,7 @@ controller → service（接口）→ service/impl（实现）→ mapper
 | OpenMole（BDR） | **已安装** v0.9.0 | `openmole/` 工作区已初始化；安装：`npm install -g openmole` |
 | Khufu（khufu-kit） | **已安装** | `.khufu/khufu.yaml` 已配置：UT=JUnit5、IT=spring-boot-test、API=rest-assured、E2E=playwright；UT 覆盖率 line≥80 / branch≥70，IT line≥60 / branch≥50；安装：`npm install -g khufu-kit` |
 
-> ⚠️ **已知缺口**：脚手架 AGENTS.md 引用的 `.agents/skills/luote-scaffold/scripts/gen-crud.js`（CRUD 样板生成脚本）当前**不存在**——`.agents/skills/` 已被 OpenSpec 技能覆盖。在其恢复（可从 create-luote 重新生成）之前，新增 CRUD 按本宪法与 [Java 代码规范](./docs/knowledge/code-standard/java/standard.md) 手写，并遵守其中全部分层/软删/Result 约定。
+> ⚠️ **已知缺口**：脚手架 AGENTS.md 引用的 `.agents/skills/luote-scaffold/scripts/gen-crud.js`（CRUD 样板生成脚本）当前**不存在**——`.agents/skills/` 已被 OpenSpec 技能覆盖。在其恢复（可从 create-luote 重新生成）之前，新增 CRUD 按本宪法与 [Java 代码规范](code-standard-java) 手写，并遵守其中全部分层/软删/Result 约定。
 
 ***
 
@@ -111,7 +111,7 @@ controller → service（接口）→ service/impl（实现）→ mapper
 - 人体数据区间**前后端双重校验**（越界前端标红、后端拒绝）：年龄 12–80、身高 100–250cm、体重 25–200kg、目标体重 25–200kg 且 ≤ 当前体重。
 - 碳循环日型除数 `2 / 2.2 / 2` 固定写死，周期 ≠ 7 天按比例放大；**禁止**用 `nH+1` 等动态值重算。
 - 营养克数后端按 `double` 存储防累计漂移，前端展示四舍五入到整数克；周期总量守恒允许 ±1g。
-- MySQL / Redis 遵守 [开发规范](./doscFile/03-开发规范.md) §4、§5（软删 + 活跃唯一约束、会话 Key 必须 TTL、无 BigKey）。
+- MySQL / Redis 遵守 [开发规范](03-开发规范) §4、§5（软删 + 活跃唯一约束、会话 Key 必须 TTL、无 BigKey）。
 - 管理端接口加 `@PreAuthorize("hasRole('ADMIN')")`。
 - 文件头注释：`作者: luote (luote) - https://luote996.cn`；注释另起一行。
 

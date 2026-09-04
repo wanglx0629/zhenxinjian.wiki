@@ -23,4 +23,4 @@
 
 **负向 / 权衡**：周期表需带模式标识与周期号；「清空当期进度」须在事务内完成（多表一致性写操作加 `@Transactional`）。
 
-**关联**：[business.md](../../../harness/context-package/business.md) §1.3、[invariants.md](../../business-rule/invariants.md) I2/I5。
+**关联**：[business.md](harness-business) §1.3、[invariants.md](business-invariants) I2/I5。

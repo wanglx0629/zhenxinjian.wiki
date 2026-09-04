@@ -26,4 +26,4 @@ UNIQUE KEY uk_xxx_username_active (username_active)
 
 **负向 / 权衡**：查询需注意 `deleted` 过滤由 MP 自动处理，手写 SQL 别忘带条件；生成列增加写放大（可接受）。
 
-**关联**：[resource.md](../../../harness/context-package/resource.md) §1、EVAL-011。
+**关联**：[resource.md](harness-resource) §1、EVAL-011。

@@ -4,7 +4,7 @@
 | ---- | ---- |
 | 文档版本 | V1.1（依据两份 PRD 原文提炼，2026-09-04） |
 | 状态 | active（开发中） |
-| 需求真源 | [PRD 索引](../README.md) |
+| 需求真源 | [PRD 索引](prd-index) |
 
 ## 目标
 
@@ -39,7 +39,7 @@
 
 `users`（openid/昵称/头像/注册登录时间）、`user_body`（性别/年龄/身高/体重/目标体重/活动系数/BMR/TDEE/缺口/目标宏量）、`foods`（名称/分类/每 100g 热量与三宏/内置或自定义/单位换算 JSON/软删状态）、`diet_records`（用户/日期/餐别/来源/食物快照/份量单位/宏量热量/备注）、`user_reminders`（总开关/三餐开关与时间/订阅授权）。
 
-> 建表细则以 [开发规范](../../../../doscFile/03-开发规范.md) §4（软删 / 生成列活跃唯一 / DOUBLE 存克数）为准。
+> 建表细则以 [开发规范](03-开发规范) §4（软删 / 生成列活跃唯一 / DOUBLE 存克数）为准。
 
 ## 原型页面 ↔ 功能对照（16 页）
 
@@ -79,6 +79,6 @@
 
 ## 实现索引
 
-- 计算口径定稿：[business.md](../../harness/context-package/business.md) §1.3 · [invariants.md](../../knowledge/business-rule/invariants.md) I4/I5
-- 三端工程结构：[backend-architecture.md](../../knowledge/arch/backend/backend-architecture.md) · [frontend-architecture.md](../../knowledge/arch/frontend/frontend-architecture.md)
-- 测试断言样例：[test-strategy.md](../../knowledge/quality/test-strategy.md) §UT
+- 计算口径定稿：[business.md](harness-business) §1.3 · [invariants.md](business-invariants) I4/I5
+- 三端工程结构：[backend-architecture.md](arch-backend) · [frontend-architecture.md](arch-frontend)
+- 测试断言样例：[test-strategy.md](test-strategy) §UT

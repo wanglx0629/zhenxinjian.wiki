@@ -13,7 +13,7 @@
 - 字符集 `utf8mb4` + `utf8mb4_unicode_ci`，引擎 InnoDB；JDBC 时区 `serverTimezone=Asia/Shanghai`，生产 `useSSL=true`。
 - 连接配置走环境变量 `DB_HOST/DB_PORT/DB_USER/DB_PASSWORD`；禁止提交真实凭据。
 - 逻辑删除 `deleted`（0/1）；必备字段 `id BIGINT AUTO_INCREMENT` / `deleted` / `create_time` / `update_time`。
-- 一期核心表：`users`、`user_body`、`foods`、`diet_records`、`user_reminders`（详见 [PRD MVP](../../prd/mvp/mvp-v1.md)）。
+- 一期核心表：`users`、`user_body`、`foods`、`diet_records`、`user_reminders`（详见 [PRD MVP](prd-mvp-v1)）。
 - 营养克数 / 热量：后端按 `DOUBLE` 存储防累计漂移（展示层四舍五入到整数克）；涉及真实金额一律 `DECIMAL`。
 - 本地初始化执行 `src/main/resources/data.sql`；生产**禁止**带 `DROP TABLE` 的全量脚本，用变更脚本 / Flyway。
 

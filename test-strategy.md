@@ -41,7 +41,7 @@
 
 ## EDD（评测驱动）
 
-生成测试前先定义评测标准（来自 [eval-set](../../../harness/eval-set/eval-set.md)），以 EVAL 编号作为用例引用锚点。
+生成测试前先定义评测标准（来自 [eval-set](harness-eval-set)），以 EVAL 编号作为用例引用锚点。
 
 ## 门禁 / 命令
 

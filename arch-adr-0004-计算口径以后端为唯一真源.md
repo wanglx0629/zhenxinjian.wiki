@@ -20,4 +20,4 @@ BMR/TDEE/宏量计算是产品核心价值，且 9/3 图片公式定稿后口径
 
 **负向 / 权衡**：前端预览与后端计算需保持公式一致（预览仅展示用途，最终以后端覆盖）；每次输入变化多一次交互延迟（可接受，性能预算 ≤1s）。
 
-**关联**：[security.md](../../../harness/context-package/security.md) §8、[invariants.md](../../business-rule/invariants.md) I1、EVAL-003。
+**关联**：[security.md](harness-security) §8、[invariants.md](business-invariants) I1、EVAL-003。
