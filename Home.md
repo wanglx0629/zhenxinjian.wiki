@@ -2,7 +2,6 @@
 
 > 微信小程序 · 生活化减脂工具：「你的私人减脂搭子」
 > 三端工程：用户小程序（UniApp）+ PC 运营管理后台（Vue 3 + Element Plus）+ 后端（Spring Boot 3）
-> 脚手架来源：[create-luote](https://create.luote996.cn/guide/getting-started.html)
 
 本 Wiki 是本项目的**约束资产与文档中心**（SDD / Harness Engineering），与主代码仓库 [zhenxinjian](https://github.com/wanglx0629/zhenxinjian) 分离维护。所有 AI Coding Agent 与开发者从这里开始。
 

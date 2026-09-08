@@ -24,7 +24,7 @@
 
 ## 1. 项目上下文
 
-**臻心减**是一款帮助健身新人小白开启生活化减脂第一步的**微信小程序**（私人陪伴式互联网健身搭子），由 create-luote 脚手架生成的三端工程承载：
+**臻心减**是一款帮助健身新人小白开启生活化减脂第一步的**微信小程序**（私人陪伴式互联网健身搭子），由三端单体工程承载：
 
 - **用户端小程序**（`apps/zhenxinjian-uniapp`）：面向 C 端用户，核心能力为「计算 + 食物库 + 记录 + 提醒」，一套代码可发布 H5 / 微信小程序。
 - **PC 运营管理后台**（`apps/zhenxinjian-front`）：面向运营人员，用户管理、食物库维护、数据查看。
@@ -98,7 +98,7 @@ controller → service（接口）→ service/impl（实现）→ mapper
 | OpenMole（BDR） | **已安装** v0.9.0 | `openmole/` 工作区已初始化；安装：`npm install -g openmole` |
 | Khufu（khufu-kit） | **已安装** | `.khufu/khufu.yaml` 已配置：UT=JUnit5、IT=spring-boot-test、API=rest-assured、E2E=playwright；UT 覆盖率 line≥80 / branch≥70，IT line≥60 / branch≥50；安装：`npm install -g khufu-kit` |
 
-> ⚠️ **已知缺口**：脚手架 AGENTS.md 引用的 `.agents/skills/luote-scaffold/scripts/gen-crud.js`（CRUD 样板生成脚本）当前**不存在**——`.agents/skills/` 已被 OpenSpec 技能覆盖。在其恢复（可从 create-luote 重新生成）之前，新增 CRUD 按本宪法与 [Java 代码规范](code-standard-java) 手写，并遵守其中全部分层/软删/Result 约定。
+> 新增 CRUD 按本宪法与 [Java 代码规范](code-standard-java) 手写，并遵守其中全部分层/软删/Result 约定。
 
 ***
 
@@ -113,7 +113,8 @@ controller → service（接口）→ service/impl（实现）→ mapper
 - 营养克数后端按 `double` 存储防累计漂移，前端展示四舍五入到整数克；周期总量守恒允许 ±1g。
 - MySQL / Redis 遵守 [开发规范](03-开发规范) §4、§5（软删 + 活跃唯一约束、会话 Key 必须 TTL、无 BigKey）。
 - 管理端接口加 `@PreAuthorize("hasRole('ADMIN')")`。
-- 文件头注释：`作者: luote (luote) - https://luote996.cn`；注释另起一行。
+- 文件头注释：`作者: wanglx`；注释另起一行。
+- Git 提交信息：功能开发用 `feature：功能说明`；修 bug 用 `fix：问题说明`（详见 [开发规范](03-开发规范) §10）。
 
 ### Never（禁止）
 
